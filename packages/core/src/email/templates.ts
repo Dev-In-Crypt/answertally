@@ -14,9 +14,9 @@ import type { EmailMessage } from "./types";
  */
 
 export const EMAIL_COPY = {
-  productName: "Answertally",
+  productName: "AnswerTally",
   /** Отправитель по умолчанию. Домен переопределяется через EMAIL_FROM. */
-  defaultFrom: "Answertally <noreply@answertally.com>",
+  defaultFrom: "AnswerTally <noreply@answertally.com>",
 } as const;
 
 export interface InviteEmailInput {

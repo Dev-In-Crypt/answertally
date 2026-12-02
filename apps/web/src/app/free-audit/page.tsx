@@ -37,7 +37,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/free-audit" },
-  title: "Free AI Visibility Audit for Your Client · Answertally",
+  title: "Free AI Visibility Audit for Your Client · AnswerTally",
   description:
     `Audit a brand for free: what ${FREE_TRIO} say about it, which sources they cite, ranked work with reasons, and a report in your brand.`,
 };

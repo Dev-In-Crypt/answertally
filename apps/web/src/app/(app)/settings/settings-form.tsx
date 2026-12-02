@@ -88,7 +88,7 @@ export function SettingsForm({
       setStatus("Logo updated");
       router.refresh();
     } catch {
-      fail("Can't reach Answertally. Check your connection and try again.");
+      fail("Can't reach AnswerTally. Check your connection and try again.");
     } finally {
       setUploading(false);
     }

@@ -24,7 +24,7 @@ import { MarketingShell } from "@/components/marketing/chrome";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/signup" },
-  title: "Create your workspace · Answertally",
+  title: "Create your workspace · AnswerTally",
   description: "Run the free audit on one brand on Perplexity, Google AI Overviews and Claude. No card.",
   robots: { index: false },
 };

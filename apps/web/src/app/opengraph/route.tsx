@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { Wordmark } from "@/components/marketing/logo";
 
 /**
  * Картинка превью ссылки (LinkedIn, Slack, X, мессенджеры).
@@ -24,23 +25,8 @@ export function GET() {
           color: "#0f172a",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-          <div
-            style={{
-              width: 64,
-              height: 64,
-              borderRadius: 14,
-              background: "#4f46e5",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              color: "white",
-              fontSize: 40,
-            }}
-          >
-            A
-          </div>
-          <div style={{ fontSize: 40 }}>Answertally</div>
+        <div style={{ display: "flex" }}>
+          <Wordmark width={440} />
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
           <div style={{ fontSize: 68, lineHeight: 1.1, maxWidth: 980 }}>

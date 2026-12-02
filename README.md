@@ -1,6 +1,6 @@
 <div align="center">
 
-# Answertally
+# AnswerTally
 
 **AI visibility measurement for agencies.**<br>
 How often ChatGPT, Perplexity, Grok and Claude name a brand, which sources they lean on,
@@ -18,7 +18,7 @@ what to fix first, and a white-label report the client approves by link.
 ## Why it exists
 
 Ask an assistant the same buyer question twice and you get a different list. One screenshot of
-ChatGPT naming a client is a coin toss you happened to catch. Answertally asks the same questions
+ChatGPT naming a client is a coin toss you happened to catch. AnswerTally asks the same questions
 repeatedly on every assistant and reports a **share of answers**, with a range and a confidence
 level, never a single answer.
 

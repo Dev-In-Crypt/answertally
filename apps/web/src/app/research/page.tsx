@@ -18,7 +18,7 @@ import { FIELD_NOTES_1 } from "./field-notes";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/research" },
-  title: "AI Answer Research: How Often Assistants Name Smaller Brands · Answertally",
+  title: "AI Answer Research: How Often Assistants Name Smaller Brands · AnswerTally",
   description:
     "Field notes from 874 ChatGPT, Perplexity and Google AI Overviews answers about eight brands: how often each was named, with ranges, how stable that was, and what the assistants cited.",
 };

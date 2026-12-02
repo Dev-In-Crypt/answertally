@@ -21,8 +21,8 @@ import { adVendors, TRACKING_ENABLED, UMAMI } from "@/config/tracking";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/legal/cookies" },
-  title: "Cookies · Answertally",
-  description: "What Answertally stores in your browser. It is less than you expect.",
+  title: "Cookies · AnswerTally",
+  description: "What AnswerTally stores in your browser. It is less than you expect.",
 };
 
 export default function CookiesPage() {

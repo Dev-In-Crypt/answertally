@@ -15,15 +15,15 @@ import { MarketingShell } from "@/components/marketing/chrome";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/compare" },
-  title: "Answertally vs Peec AI, Otterly, Profound and Scrunch",
+  title: "AnswerTally vs Peec AI, Otterly, Profound and Scrunch",
   description:
-    "How Answertally compares with Peec AI, OtterlyAI, Profound and Scrunch on pricing, the headline metric, ranges, white-label reports and engines. Checked on each vendor’s site.",
+    "How AnswerTally compares with Peec AI, OtterlyAI, Profound and Scrunch on pricing, the headline metric, ranges, white-label reports and engines. Checked on each vendor’s site.",
 };
 
 const CHECKED = "7 October 2026";
 
 type Cell = { text: string; href?: string };
-const VENDORS = ["Answertally", "Peec AI", "OtterlyAI", "Profound", "Scrunch"] as const;
+const VENDORS = ["AnswerTally", "Peec AI", "OtterlyAI", "Profound", "Scrunch"] as const;
 
 const ROWS: { label: string; cells: Cell[] }[] = [
   {
@@ -110,7 +110,7 @@ export default function ComparePage() {
             </h1>
             <p className="lead">
               Peec AI, OtterlyAI, Profound and Scrunch are good tools, and they lead with a single
-              visibility figure or a position. Answertally is built for the agency handing the
+              visibility figure or a position. AnswerTally is built for the agency handing the
               number to a client: every share comes with its range, the answers behind it, and a
               report in the agency’s brand. Checked on each vendor’s own site on {CHECKED}.
             </p>
@@ -184,7 +184,7 @@ export default function ComparePage() {
               </p>
             </div>
             <div className="limit">
-              <h3>Pick Answertally if</h3>
+              <h3>Pick AnswerTally if</h3>
               <p>
                 You run AI visibility as a service for many clients: priced per client with the whole
                 team included, every figure with a range your client can check, ranked work with a

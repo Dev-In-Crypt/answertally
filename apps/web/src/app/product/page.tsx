@@ -37,9 +37,9 @@ import { ReportPreview } from "@/components/marketing/report-preview";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/product" },
-  title: "AI Visibility Platform for Agencies · Answertally",
+  title: "AI Visibility Platform for Agencies · AnswerTally",
   description:
-    "Measure, diagnose, act, run experiments and report: how Answertally turns sampled AI answers into ranked agency work and white-label reports.",
+    "Measure, diagnose, act, run experiments and report: how AnswerTally turns sampled AI answers into ranked agency work and white-label reports.",
 };
 
 const WL = MARKETING_COPY.whiteLabel;

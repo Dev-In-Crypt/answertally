@@ -32,8 +32,8 @@ import { SUPPORT_EMAIL } from "@/config/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/legal/terms" },
-  title: "Terms of service · Answertally",
-  description: "The agreement between your agency and Answertally, in plain language.",
+  title: "Terms of service · AnswerTally",
+  description: "The agreement between your agency and AnswerTally, in plain language.",
 };
 
 /** Те же условия, что на /partners: договор и витрина не должны обещать разное. */
@@ -46,13 +46,13 @@ const PARTNER = partnerTerms({
 });
 
 export default function TermsPage() {
-  const us = LEGAL_ENTITY?.name ?? "the Answertally team";
+  const us = LEGAL_ENTITY?.name ?? "the AnswerTally team";
 
   return (
     <>
       <h1>Terms of service</h1>
       <p className="lede">
-        These terms cover your use of Answertally. They are written to be read, not to be survived.
+        These terms cover your use of AnswerTally. They are written to be read, not to be survived.
         Where something limits what you can expect from us, it says so in the same plain words as
         the rest.
       </p>
@@ -70,7 +70,7 @@ export default function TermsPage() {
 
       <h2>2. What the service does</h2>
       <p>
-        Answertally asks AI assistants the questions you set, records their answers, counts how often
+        AnswerTally asks AI assistants the questions you set, records their answers, counts how often
         the brands you track are named, groups the sources those answers cite, and turns that into
         ranked work and reports you can share.
       </p>
@@ -107,7 +107,7 @@ export default function TermsPage() {
       <h2>4. What we are not selling</h2>
       <p>
         We license the analysis and the reports. We do not resell model access, and this agreement
-        gives you no right to use Answertally as a way to reach an assistant provider&rsquo;s API for
+        gives you no right to use AnswerTally as a way to reach an assistant provider&rsquo;s API for
         other purposes.
       </p>
       <p>

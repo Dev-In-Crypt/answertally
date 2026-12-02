@@ -56,7 +56,7 @@ describe("agency.invite: занятые и повторные адреса", () 
 
     // Другое написание того же ящика Gmail — тот же аккаунт.
     await expect(caller().agency.invite({ email: `j.doe${tag}@gmail.com` })).rejects.toThrow(
-      /already has its own Answertally workspace/,
+      /already has its own AnswerTally workspace/,
     );
     expect(mailbox.sent).toHaveLength(0);
     expect(await caller().agency.invites()).toHaveLength(0);

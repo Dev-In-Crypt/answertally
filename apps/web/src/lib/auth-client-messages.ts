@@ -20,7 +20,7 @@ export interface AuthClientError {
 }
 
 export const NETWORK_ERROR_MESSAGE =
-  "Can't reach Answertally. Check your connection and try again.";
+  "Can't reach AnswerTally. Check your connection and try again.";
 const GENERIC_ERROR_MESSAGE = `Something went wrong on our side. Try again in a minute, or write to ${SUPPORT_EMAIL}.`;
 
 const BY_CODE: Record<string, string> = {

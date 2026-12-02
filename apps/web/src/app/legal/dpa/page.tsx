@@ -16,9 +16,9 @@ import { SUBPROCESSOR_NOTICE_DAYS } from "@/config/legal";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/legal/dpa" },
-  title: "Data processing terms · Answertally",
+  title: "Data processing terms · AnswerTally",
   description:
-    "How responsibility for your clients' data splits between your agency and Answertally.",
+    "How responsibility for your clients' data splits between your agency and AnswerTally.",
 };
 
 export default function DpaPage() {

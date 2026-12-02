@@ -84,7 +84,7 @@ test("the product has an icon and a name on the tab", async ({ page }) => {
    */
   const response = await page.goto("/");
   expect(response?.ok()).toBe(true);
-  await expect(page).toHaveTitle(/Answertally/);
+  await expect(page).toHaveTitle(/AnswerTally/);
 
   const href = await page.locator('link[rel~="icon"]').first().getAttribute("href");
   expect(href, "no favicon is declared").toBeTruthy();

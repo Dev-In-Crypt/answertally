@@ -25,7 +25,7 @@ import "./proposal.css";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/proposal-template" },
-  title: "Proposal template · Answertally",
+  title: "Proposal template · AnswerTally",
   description:
     "An AI-visibility proposal an agency can adapt for its client: situation, what is measured, the work, reporting, cost and what is not promised.",
 };

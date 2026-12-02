@@ -36,7 +36,7 @@ import { ReportPreview } from "@/components/marketing/report-preview";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  title: "AI Visibility Reporting for Agencies · Answertally",
+  title: "AI Visibility Reporting for Agencies · AnswerTally",
   description:
     "Answer “are we in ChatGPT?” with sampled AI answers, ranges and confidence levels, ranked work with reasons, and a white-label report for your client.",
 };
@@ -95,7 +95,7 @@ export default async function HomePage() {
             {
               "@type": "Organization",
               "@id": `${SITE_URL}/#organization`,
-              name: "Answertally",
+              name: "AnswerTally",
               url: SITE_URL,
               logo: `${SITE_URL}/icon.svg`,
               contactPoint: {
@@ -106,7 +106,7 @@ export default async function HomePage() {
             },
             {
               "@type": "SoftwareApplication",
-              name: "Answertally",
+              name: "AnswerTally",
               url: SITE_URL,
               applicationCategory: "BusinessApplication",
               operatingSystem: "Web",
@@ -233,7 +233,7 @@ export default async function HomePage() {
           <SecHead n={1} title="A new service for clients you already have">
             Your clients already ask what ChatGPT says about them. You have the relationship, the SEO
             team and the reporting habit. What is missing is a way to measure it and something to
-            hand over, and that is the part Answertally does, so the service does not start with a
+            hand over, and that is the part AnswerTally does, so the service does not start with a
             new hire.
           </SecHead>
           <div className="notes2">
@@ -260,7 +260,7 @@ export default async function HomePage() {
             <div className="card pad money">
               <h3 className="h4">Your team does the work, not the spreadsheet</h3>
               <p className="small">
-                Answertally does the asking, reading and counting. Each piece of work opens as a brief
+                AnswerTally does the asking, reading and counting. Each piece of work opens as a brief
                 with its objective, the numbers behind it, steps and acceptance criteria, and one view
                 across every client shows which ones need attention this week.
               </p>
@@ -416,7 +416,7 @@ export default async function HomePage() {
         <div className="wrap">
           <SecHead n={4} title="Evidence, not a score">
             A single score or a rank is easy to sell and impossible for your client to check. The
-            first time it swings for no reason, the agency takes the blame. Answertally shows the
+            first time it swings for no reason, the agency takes the blame. AnswerTally shows the
             answers behind every number instead.
           </SecHead>
           <div className="split even">

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ForgotPasswordForm } from "./forgot-password-form";
 
 export const metadata: Metadata = {
-  title: "Reset your password · Answertally",
+  title: "Reset your password · AnswerTally",
   robots: { index: false },
 };
 

@@ -83,7 +83,7 @@ const CLIENT_SECTIONS: Record<string, string> = {
  * Заголовок вкладки по адресу.
  *
  * Большинство экранов — клиентские компоненты и не могут объявить metadata,
- * а вкладки «Answertally», «Answertally», «Answertally» не различить.
+ * а вкладки «AnswerTally», «AnswerTally», «AnswerTally» не различить.
  */
 function tabTitle(pathname: string): string {
   const parts = pathname.split("/").filter(Boolean);
@@ -91,7 +91,7 @@ function tabTitle(pathname: string): string {
     parts[0] === "clients" && parts.length > 1
       ? (CLIENT_SECTIONS[parts[2] ?? ""] ?? CLIENT_SECTIONS[parts[1] ?? ""] ?? "Client")
       : NAV.find((item) => item.href === activeHref(pathname))?.label;
-  return section ? `${section} · Answertally` : "Answertally";
+  return section ? `${section} · AnswerTally` : "AnswerTally";
 }
 
 /**
@@ -206,7 +206,7 @@ export function AppShell({
     <div className="flex min-h-screen">
       <aside className="hidden w-56 shrink-0 flex-col border-r bg-secondary/40 px-3 py-4 md:flex">
         {/* Знак ведёт на сайт: иного пути из кабинета на главную нет. */}
-        <Link href="/" className="mb-6 block px-2 py-1" title="Answertally home">
+        <Link href="/" className="mb-6 block px-2 py-1" title="AnswerTally home">
           <span className="block h-5 text-foreground [&>svg]:h-full [&>svg]:w-auto">
             <Wordmark />
           </span>
@@ -241,7 +241,7 @@ export function AppShell({
         */}
         <header className="flex h-14 items-center justify-between gap-4 border-b px-4 sm:px-6">
           <div className="flex min-w-0 items-center gap-3 md:hidden">
-            <Link href="/" aria-label="Answertally home" className="shrink-0">
+            <Link href="/" aria-label="AnswerTally home" className="shrink-0">
               <Mark className="size-5" />
             </Link>
             {/* Правый край ряда гаснет: так видно, что пункты продолжаются за

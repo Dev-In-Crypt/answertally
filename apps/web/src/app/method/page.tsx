@@ -28,9 +28,9 @@ import { LIMITS, SPARKTORO_STUDY } from "@/components/marketing/content";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/method" },
-  title: "How We Measure AI Visibility · Answertally",
+  title: "How We Measure AI Visibility · AnswerTally",
   description:
-    "How Answertally measures AI visibility: repeated samples per question and assistant, ranges and confidence levels, no rank, no single score.",
+    "How AnswerTally measures AI visibility: repeated samples per question and assistant, ranges and confidence levels, no rank, no single score.",
 };
 
 const MEDIUM = SAMPLE_CONFIDENCE_THRESHOLDS.medium;

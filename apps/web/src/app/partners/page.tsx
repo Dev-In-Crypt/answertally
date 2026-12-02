@@ -37,7 +37,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/partners" },
-  title: "White-Label AI Visibility Reports for Agencies · Answertally",
+  title: "White-Label AI Visibility Reports for Agencies · AnswerTally",
   description:
     "Run AI-visibility measurement as your own service: a workspace per client, reports in your brand, priced per client account. You set your price.",
 };

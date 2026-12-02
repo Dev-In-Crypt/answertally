@@ -13,8 +13,8 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/legal/acceptable-use" },
-  title: "Acceptable use · Answertally",
-  description: "What Answertally may not be used for, and what happens if it is.",
+  title: "Acceptable use · AnswerTally",
+  description: "What AnswerTally may not be used for, and what happens if it is.",
 };
 
 export default function AcceptableUsePage() {
@@ -29,7 +29,7 @@ export default function AcceptableUsePage() {
 
       <h2>Measure companies, not people</h2>
       <p>
-        Answertally is for measuring how brands appear in assistant answers. Do not use it to track,
+        AnswerTally is for measuring how brands appear in assistant answers. Do not use it to track,
         profile or build a picture of a private individual, whether by making a person the subject of the
         tracked questions, or by using the stored answers to find things out about someone.
       </p>

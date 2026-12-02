@@ -5,7 +5,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Answertally",
+  title: "AnswerTally",
   description: "AI visibility measurement and delivery for agencies.",
   /**
    * Превью ссылки на сайт. Страница, задающая своё openGraph, заменяет его
@@ -13,8 +13,8 @@ export const metadata: Metadata = {
    */
   openGraph: {
     type: "website",
-    siteName: "Answertally",
-    images: [{ url: "/opengraph", width: 1200, height: 630, alt: "Answertally" }],
+    siteName: "AnswerTally",
+    images: [{ url: "/opengraph", width: 1200, height: 630, alt: "AnswerTally" }],
   },
   twitter: { card: "summary_large_image", images: ["/opengraph"] },
 };

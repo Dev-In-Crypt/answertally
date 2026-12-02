@@ -122,7 +122,7 @@ export const PRICING_NOTES = {
     "Plans are agreed directly rather than through a checkout: say how many clients you plan to measure, and the matching plan is set up.",
   stepBillingDirect: "Billing is set up with us directly, and the plan’s limits apply from then on.",
   seoSuite:
-    "Keep your SEO suite. Semrush or Ahrefs stay where your keyword and backlink work lives; Answertally is the client-facing AI-visibility layer next to them and does not try to replace them.",
+    "Keep your SEO suite. Semrush or Ahrefs stay where your keyword and backlink work lives; AnswerTally is the client-facing AI-visibility layer next to them and does not try to replace them.",
 };
 
 /**

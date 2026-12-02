@@ -16,7 +16,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/legal/refunds" },
-  title: "Billing and refunds · Answertally",
+  title: "Billing and refunds · AnswerTally",
   description: "How billing works, how to cancel, and when money comes back.",
 };
 
@@ -31,7 +31,7 @@ export default function RefundsPage() {
 
       <h2>Business customers only</h2>
       <p>
-        Answertally is sold to businesses, not to consumers. By subscribing you confirm you are
+        AnswerTally is sold to businesses, not to consumers. By subscribing you confirm you are
         acting for your agency or company, so consumer cooling-off rules for distance purchases do
         not apply.
       </p>

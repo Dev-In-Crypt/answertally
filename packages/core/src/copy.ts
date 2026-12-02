@@ -380,7 +380,7 @@ export const OPPORTUNITY_COPY = {
 export const MARKETING_COPY = {
   /** Подвал каждой страницы сайта. */
   siteBasis:
-    "Every figure on this site is estimated from repeated samples of assistant answers. Example agencies, clients, competitors and *.example domains are invented. ChatGPT, Perplexity, Grok, Claude and Google are trademarks of their owners; Answertally is not affiliated with or endorsed by them.",
+    "Every figure on this site is estimated from repeated samples of assistant answers. Example agencies, clients, competitors and *.example domains are invented. ChatGPT, Perplexity, Grok, Claude and Google are trademarks of their owners; AnswerTally is not affiliated with or endorsed by them.",
   /** Карточка «как сделана каждая цифра». */
   methodNote:
     "Everything is estimated from repeated samples of assistant answers. Nothing is published anywhere until you approve it.",

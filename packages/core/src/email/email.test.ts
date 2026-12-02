@@ -342,7 +342,7 @@ describe("ResendEmailSender", () => {
 
     const sender = new ResendEmailSender({
       apiKey: "test-key",
-      from: "Answertally <noreply@test>",
+      from: "AnswerTally <noreply@test>",
       fetchImpl: fetchImpl as unknown as typeof fetch,
     });
 
@@ -352,7 +352,7 @@ describe("ResendEmailSender", () => {
     expect(fetchImpl).toHaveBeenCalledTimes(1);
 
     const payload = payloadOf(fetchImpl);
-    expect(payload["from"]).toBe("Answertally <noreply@test>");
+    expect(payload["from"]).toBe("AnswerTally <noreply@test>");
     expect(payload["to"]).toEqual(["x@test"]);
   });
 
@@ -361,7 +361,7 @@ describe("ResendEmailSender", () => {
     const fetchImpl = vi.fn(async () => okResponse("msg_2"));
     const sender = new ResendEmailSender({
       apiKey: "test-key",
-      from: "Answertally <noreply@test>",
+      from: "AnswerTally <noreply@test>",
       fetchImpl: fetchImpl as unknown as typeof fetch,
     });
 
@@ -369,7 +369,7 @@ describe("ResendEmailSender", () => {
 
     const payload = payloadOf(fetchImpl);
     expect(payload["from"]).toBe('"Northwind Studio" <noreply@test>');
-    expect(payload["from"]).not.toContain("Answertally");
+    expect(payload["from"]).not.toContain("AnswerTally");
     // Ответ клиента приходит агентству, а не в технический ящик.
     expect(payload["reply_to"]).toEqual(["hello@northwind.test"]);
   });
@@ -377,8 +377,8 @@ describe("ResendEmailSender", () => {
   it("адрес без имени дополняется именем продукта", () => {
     // EMAIL_FROM=noreply@agency.com — законная настройка, но голый адрес в
     // поле «От» читается как машинная рассылка.
-    expect(composeFrom("noreply@answertally.com")).toBe('"Answertally" <noreply@answertally.com>');
-    expect(composeFrom("Answertally <noreply@test>")).toBe("Answertally <noreply@test>");
+    expect(composeFrom("noreply@answertally.com")).toBe('"AnswerTally" <noreply@answertally.com>');
+    expect(composeFrom("AnswerTally <noreply@test>")).toBe("AnswerTally <noreply@test>");
   });
 
   it("адрес для ответа не может дописать письму лишний заголовок", async () => {
@@ -415,7 +415,7 @@ describe("ResendEmailSender", () => {
     expect(withDisplayName("noreply@test", 'Evil "Co" <x>\r\nBcc: a@b')).toBe(
       '"Evil Co xBcc: a@b" <noreply@test>',
     );
-    expect(withDisplayName("Answertally <noreply@test>", '""')).toBe("Answertally <noreply@test>");
+    expect(withDisplayName("AnswerTally <noreply@test>", '""')).toBe("AnswerTally <noreply@test>");
   });
 
   it("повторяет попытку на 500 и добивается ответа", async () => {

@@ -40,6 +40,7 @@ vi.mock("./[token]/approve-form", () => ({ ApproveForm: () => null }));
  * которой больше нет, и пройдёт на любой разметке.
  */
 const VENDOR_TRACES = [
+  "AnswerTally",
   "Answertally",
   "answertally",
   // Знак продукта из apps/web/src/app/icon.svg: индиговая плитка.

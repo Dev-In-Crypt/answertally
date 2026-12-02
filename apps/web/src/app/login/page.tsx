@@ -18,8 +18,8 @@ import { safeNextPath, verificationLinkNotice } from "@/lib/auth-client-messages
 export const metadata: Metadata = {
   alternates: { canonical: "/login" },
   robots: { index: false },
-  title: "Sign in · Answertally",
-  description: "Sign in to your Answertally workspace.",
+  title: "Sign in · AnswerTally",
+  description: "Sign in to your AnswerTally workspace.",
 };
 
 export default async function LoginPage({

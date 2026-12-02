@@ -19,11 +19,11 @@ import { collectConsoleErrors } from "./console";
  */
 
 const PAGES = [
-  { path: "/", h1: /Buyers ask ChatGPT/, title: /Answertally/ },
-  { path: "/product", h1: /From the answers assistants give/, title: /AI Visibility Platform for Agencies · Answertally/ },
-  { path: "/method", h1: /How we measure/, title: /How We Measure AI Visibility · Answertally/ },
-  { path: "/pricing", h1: /Priced per client/, title: /Pricing: AI Visibility Tracking per Client · Answertally/ },
-  { path: "/free-audit", h1: /Audit a client, or a prospect you are pitching/, title: /Free AI Visibility Audit for Your Client · Answertally/ },
+  { path: "/", h1: /Buyers ask ChatGPT/, title: /AnswerTally/ },
+  { path: "/product", h1: /From the answers assistants give/, title: /AI Visibility Platform for Agencies · AnswerTally/ },
+  { path: "/method", h1: /How we measure/, title: /How We Measure AI Visibility · AnswerTally/ },
+  { path: "/pricing", h1: /Priced per client/, title: /Pricing: AI Visibility Tracking per Client · AnswerTally/ },
+  { path: "/free-audit", h1: /Audit a client, or a prospect you are pitching/, title: /Free AI Visibility Audit for Your Client · AnswerTally/ },
 ] as const;
 
 const usd = (value: number) => `$${value.toLocaleString("en-US")}`;
@@ -94,7 +94,7 @@ test("the header takes a visitor to each marketing page", async ({ page }) => {
     "/method",
   );
 
-  await header.getByRole("link", { name: "Answertally home" }).click();
+  await header.getByRole("link", { name: "AnswerTally home" }).click();
   await expect(page).toHaveURL(/\/$/);
 });
 

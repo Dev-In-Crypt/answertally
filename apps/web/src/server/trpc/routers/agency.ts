@@ -155,7 +155,7 @@ export const agencyRouter = router({
           // Чужой адрес в другом написании не называем: это уже не наш участник.
           message:
             existing.agencyId !== ctx.user.agencyId
-              ? `${email} already has its own Answertally workspace, and an account belongs to one workspace. Invite a different address.`
+              ? `${email} already has its own AnswerTally workspace, and an account belongs to one workspace. Invite a different address.`
               : existing.deactivatedAt
                 ? `This person was in your workspace as ${existing.email}. Invite that address to bring them back.`
                 : `${existing.email} is already on your team.`,

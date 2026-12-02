@@ -18,12 +18,12 @@ import { adVendors, TRACKING_ENABLED } from "@/config/tracking";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/legal/privacy" },
-  title: "Privacy policy · Answertally",
-  description: "What data Answertally holds, why, for how long, and who else can see it.",
+  title: "Privacy policy · AnswerTally",
+  description: "What data AnswerTally holds, why, for how long, and who else can see it.",
 };
 
 export default function PrivacyPage() {
-  const us = LEGAL_ENTITY?.name ?? "the Answertally team";
+  const us = LEGAL_ENTITY?.name ?? "the AnswerTally team";
 
   return (
     <>
@@ -35,7 +35,7 @@ export default function PrivacyPage() {
 
       <h2>Two roles, not one</h2>
       <p>
-        Answertally sits between an agency and its clients, so our responsibilities split in two,
+        AnswerTally sits between an agency and its clients, so our responsibilities split in two,
         and it matters which one applies.
       </p>
       <p>

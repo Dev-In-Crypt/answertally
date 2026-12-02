@@ -143,7 +143,7 @@ export async function fetchSiteSummary(domain: string, fetchImpl: typeof fetch =
       const response: Response = await fetchImpl(url, {
         redirect: "manual",
         signal: AbortSignal.timeout(TIMEOUT_MS),
-        headers: { "User-Agent": "AnswertallyBot/1.0 (+https://answertally.com)", Accept: "text/html", "Accept-Language": "en-US,en;q=0.9" },
+        headers: { "User-Agent": "AnswerTallyBot/1.0 (+https://answertally.com)", Accept: "text/html", "Accept-Language": "en-US,en;q=0.9" },
       });
       const location: string | null = response.headers.get("location");
       if (response.status >= 300 && response.status < 400 && location) {

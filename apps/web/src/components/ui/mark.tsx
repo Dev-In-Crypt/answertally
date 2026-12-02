@@ -1,25 +1,30 @@
 import { cn } from "@/lib/utils";
 
 /**
- * Знак продукта: [•] на плитке, по утверждённому брендбуку (logo-symbol.svg).
+ * Знак продукта: две галочки на плитке, те же, что вместо «w» в надписи
+ * AnswerTally (декабрь 2026, сменили скобки [•]).
  *
- * Цитатные скобки с точкой: ссылка на источник в тексте выглядит как [1], и
- * продукт как раз про то, попал ли клиент в такую ссылку. Скобки — залитые
- * фигуры, а не обводка: так геометрия совпадает с брендбуком на любом размере.
+ * Tally — подсчёт отметок, а галочка — «назван в ответе». Галочки — обводка с
+ * острыми углами, а не скругление: так они ближе к срезам Inter. Та же
+ * геометрия лежит в app/icon.svg и на картинке превью — правится вместе.
  *
  * Цвет берётся из акцента темы, а не задан жёстко: в клиентском отчёте акцент
  * подменяется цветом агентства, и знак туда не попадает вовсе — но если
  * когда-нибудь попадёт, он не должен спорить с чужим брендом.
  */
+export const CHECKS_PATH = "M4.5 16.3 L9.1 22.5 L16 10.1 M16.8 16.9 L20.2 22.5 L27.5 9.5";
+export const CHECKS_STROKE = 3.2;
+
 export function Mark({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 32" aria-hidden className={cn("size-6 shrink-0", className)}>
       <rect width="32" height="32" rx="7" className="fill-primary" />
       <path
-        className="fill-primary-foreground"
-        d="M6 6 L14 6 L14 10 L10 10 L10 22 L14 22 L14 26 L6 26 Z M26 6 L18 6 L18 10 L22 10 L22 22 L18 22 L18 26 L26 26 Z"
+        className="stroke-primary-foreground"
+        fill="none"
+        strokeWidth={CHECKS_STROKE}
+        d={CHECKS_PATH}
       />
-      <circle cx="16" cy="16" r="3" className="fill-primary-foreground" />
     </svg>
   );
 }

@@ -18,9 +18,9 @@ import { SUBPROCESSOR_NOTICE_DAYS } from "@/config/legal";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/legal/subprocessors" },
-  title: "Sub-processors · Answertally",
+  title: "Sub-processors · AnswerTally",
   description:
-    "Every third party that can receive data when you use Answertally, what it receives, and why.",
+    "Every third party that can receive data when you use AnswerTally, what it receives, and why.",
 };
 
 interface Row {
@@ -153,7 +153,7 @@ export default function SubprocessorsPage() {
     <>
       <h1>Sub-processors</h1>
       <p className="lede">
-        Everyone outside our own systems who can receive data when you use Answertally. Nobody else
+        Everyone outside our own systems who can receive data when you use AnswerTally. Nobody else
         does.
       </p>
 

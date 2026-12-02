@@ -12,9 +12,9 @@ export function GET(): Response {
   const plans = PLANS.map((plan) => `${plan.name} ${usd(plan.priceUsd)}/month (up to ${plan.clientLimit} clients)`).join(", ");
   const page = (path: string, title: string, note: string) => `- [${title}](${SITE_URL}${path}): ${note}`;
   const body = [
-    "# Answertally",
+    "# AnswerTally",
     "",
-    "> AI visibility measurement and white-label reporting for SEO, content and digital agencies. Answertally asks ChatGPT, Perplexity and Claude by default, and Google AI Overviews (the AI answer above Google results), Google AI Mode and Grok (from the Growth plan) when switched on per client, the questions a client's buyers ask, several times each, and reports how often the client is named, with a range and a confidence level, the sources the answers cite, ranked work with a reason on every item, and a report in the agency's brand.",
+    "> AI visibility measurement and white-label reporting for SEO, content and digital agencies. AnswerTally asks ChatGPT, Perplexity and Claude by default, and Google AI Overviews (the AI answer above Google results), Google AI Mode and Grok (from the Growth plan) when switched on per client, the questions a client's buyers ask, several times each, and reports how often the client is named, with a range and a confidence level, the sources the answers cite, ranked work with a reason on every item, and a report in the agency's brand.",
     "",
     `Pricing is per client account, with the whole team included: ${plans}. One free audit per agency, no card needed.`,
     "",
@@ -26,7 +26,7 @@ export function GET(): Response {
     page("/free-audit", "Free audit", "what the free audit produces"),
     page("/sample-report", "Example report", "a white-label client report with invented example data"),
     page("/research", "Research", "field notes from measured ChatGPT and Perplexity answers"),
-    page("/compare", "Compare", "Answertally next to Peec AI, OtterlyAI, Profound and Scrunch"),
+    page("/compare", "Compare", "AnswerTally next to Peec AI, OtterlyAI, Profound and Scrunch"),
     page("/partners", "For agencies", "selling AI visibility as a service"),
     "",
   ].join("\n");

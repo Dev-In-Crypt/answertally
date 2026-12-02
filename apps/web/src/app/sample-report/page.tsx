@@ -11,7 +11,7 @@ import { SampleFrame } from "./sample-frame";
  */
 export const metadata: Metadata = {
   alternates: { canonical: "/sample-report" },
-  title: "AI Visibility Report Example for Clients · Answertally",
+  title: "AI Visibility Report Example for Clients · AnswerTally",
   description:
     "How to report AI visibility to a client: a sample white-label report with share of answers, ranges, cited sources and the next sprint the client approves.",
 };
