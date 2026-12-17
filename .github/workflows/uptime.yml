@@ -1,7 +1,7 @@
 # Монитор доступности answertally.com.
 #
 # Каждые 5 минут: /api/health отвечает 200 и {"status":"ok"} (это пинг базы,
-# Redis он не проверяет), главная отвечает 200 и содержит «Answertally»,
+# Redis он не проверяет), главная отвечает 200 и содержит «AnswerTally» (имя продукта, с 02.12.2026 — с заглавной T),
 # сертификат живёт ещё больше 14 дней. Каждая проверка — до трёх попыток с
 # паузой 20 с, чтобы один сбой сети не будил фаундера.
 #
@@ -14,7 +14,7 @@
 #
 # Переезд на UptimeRobot (или аналог): монитор типа Keyword,
 # URL https://answertally.com/api/health, ключевое слово "ok"; второй — для
-# https://answertally.com/ со словом "Answertally". После этого файл удалить.
+# https://answertally.com/ со словом "AnswerTally". После этого файл удалить.
 
 name: Uptime
 
@@ -59,7 +59,7 @@ jobs:
             # Через переменную, а не "| grep -q": grep закрывает трубу раньше и
             # curl пишет в лог ложную ошибку 23.
             page=$(curl -fsS --max-time 20 "https://$SITE/") || return 1
-            [[ $page == *Answertally* ]]
+            [[ $page == *AnswerTally* ]]
           }
 
           cert() {
