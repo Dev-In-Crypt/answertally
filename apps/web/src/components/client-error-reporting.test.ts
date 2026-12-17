@@ -197,7 +197,16 @@ describe("инициализация браузерного SDK", () => {
   it("PII выключен и трассировки не собираются", async () => {
     const source = await readFile(new URL("./client-error-reporting.tsx", import.meta.url), "utf8");
 
-    expect(source).toContain("sendDefaultPii: false");
+    expect(source.match(/dataCollection: NO_PERSONAL_DATA/g)).toHaveLength(2);
+    for (const off of [
+      "userInfo: false",
+      "cookies: false",
+      "httpHeaders: false",
+      "httpBodies: []",
+      "urlQueryParams: false",
+    ]) {
+      expect(source).toContain(off);
+    }
     expect(source).toContain("tracesSampleRate: 0");
     // Профиль пользователя в Sentry не передаётся нигде.
     expect(source).not.toContain("setUser");

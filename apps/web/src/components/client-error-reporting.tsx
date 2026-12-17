@@ -17,7 +17,7 @@ import { scrubEvent } from "@repo/core/observability/scrub";
  * подставлять нельзя. Импорт динамический — без DSN код SDK не грузится вовсе.
  *
  * Имя и почта пользователя остаются в браузере: профиль в Sentry не
- * передаётся, `sendDefaultPii` выключен, а всё, что SDK собрал сам, проходит
+ * передаётся, сбор персональных данных (`dataCollection`) выключен, а всё, что SDK собрал сам, проходит
  * через общий скраббер перед отправкой.
  *
  * Глубокие импорты из core (а не из корня пакета) — чтобы в клиентский бандл
@@ -131,6 +131,20 @@ export interface ClientErrorReportingProps {
   release?: string;
 }
 
+// Sentry 11 по умолчанию собирает пользователя, куки, заголовки, query и тела
+// запросов; выключатель sendDefaultPii убран. Ответы моделей и данные клиентов
+// агентства в отчёт об ошибке не уходят — поэтому всё выключено явно.
+const NO_PERSONAL_DATA: NonNullable<SentryBrowser.BrowserOptions["dataCollection"]> = {
+  userInfo: false,
+  cookies: false,
+  httpHeaders: false,
+  httpBodies: [],
+  urlQueryParams: false,
+  graphQL: { document: false, variables: false },
+  genAI: { inputs: false, outputs: false },
+  stackFrameVariables: false,
+};
+
 /**
  * Поднимает SDK, если его ещё нет, и отдаёт его.
  *
@@ -160,8 +174,7 @@ async function startBrowserReporting(
     environment: environment ?? process.env.NODE_ENV ?? "development",
     release: release ?? DEV_RELEASE,
     tracesSampleRate: 0,
-    // Ответы моделей и данные клиентов агентства в отчёт об ошибке не уходят.
-    sendDefaultPii: false,
+    dataCollection: NO_PERSONAL_DATA,
     maxBreadcrumbs: 20,
     ignoreErrors: IGNORED,
     denyUrls: IGNORED_SOURCES,
@@ -213,8 +226,7 @@ export function ClientErrorReporting({
         environment: environment ?? process.env.NODE_ENV ?? "development",
         release: release ?? DEV_RELEASE,
         tracesSampleRate: 0,
-        // Ответы моделей и данные клиентов агентства в отчёт об ошибке не уходят.
-        sendDefaultPii: false,
+        dataCollection: NO_PERSONAL_DATA,
         maxBreadcrumbs: 20,
         ignoreErrors: IGNORED,
         denyUrls: IGNORED_SOURCES,
